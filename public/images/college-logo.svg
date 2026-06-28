@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Demo College logo">
+  <rect width="256" height="256" rx="36" fill="#0f172a"/>
+  <path d="M128 42 42 84l86 42 86-42-86-42Z" fill="#38bdf8"/>
+  <path d="M76 112v44c0 25 23 46 52 46s52-21 52-46v-44l-52 25-52-25Z" fill="#e0f2fe"/>
+  <path d="M210 94v62" stroke="#38bdf8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="210" cy="174" r="12" fill="#38bdf8"/>
+</svg>

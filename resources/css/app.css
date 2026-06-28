@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --brand-navy: #123f6d;
+    --brand-blue: #0f6fa7;
+    --brand-sky: #19a7d8;
+    --brand-orange: #f28c1b;
+    --brand-amber: #f7bd37;
+}
+
+html {
+    color-scheme: light;
+}
+
+html.dark {
+    color-scheme: dark;
+}
+
+body {
+    @apply bg-zinc-50 text-zinc-950 antialiased dark:bg-zinc-950 dark:text-zinc-100;
+}
+
+*,
+::before,
+::after {
+    transition-duration: 180ms;
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-timing-function: ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+        transition-duration: 0ms;
+    }
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+html:not(.dark) .bg-zinc-950,
+html:not(.dark) .bg-zinc-950\/90 {
+    background-color: rgb(244 244 245 / var(--tw-bg-opacity, 1)) !important;
+}
+
+html:not(.dark) .bg-zinc-900,
+html:not(.dark) .bg-zinc-900\/70,
+html:not(.dark) .bg-zinc-900\/80 {
+    background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1)) !important;
+}
+
+html:not(.dark) .bg-zinc-800 {
+    background-color: rgb(228 228 231 / var(--tw-bg-opacity, 1)) !important;
+}
+
+html:not(.dark) .border-zinc-800,
+html:not(.dark) .border-zinc-700 {
+    border-color: rgb(228 228 231 / var(--tw-border-opacity, 1)) !important;
+}
+
+html:not(.dark) .divide-zinc-800 > :not([hidden]) ~ :not([hidden]) {
+    border-color: rgb(228 228 231 / var(--tw-divide-opacity, 1)) !important;
+}
+
+html:not(.dark) .text-white,
+html:not(.dark) .text-zinc-100 {
+    color: rgb(9 9 11 / var(--tw-text-opacity, 1)) !important;
+}
+
+html:not(.dark) .text-zinc-300,
+html:not(.dark) .text-zinc-400 {
+    color: rgb(63 63 70 / var(--tw-text-opacity, 1)) !important;
+}
+
+html:not(.dark) .text-zinc-500 {
+    color: rgb(82 82 91 / var(--tw-text-opacity, 1)) !important;
+}
+
+.bg-cyan-500 {
+    background-color: var(--brand-orange) !important;
+}
+
+.hover\:bg-cyan-400:hover {
+    background-color: var(--brand-amber) !important;
+}
+
+.text-cyan-300 {
+    color: var(--brand-orange) !important;
+}
+
+.focus\:border-cyan-500:focus {
+    border-color: var(--brand-blue) !important;
+}
+
+.focus\:ring-cyan-500:focus {
+    --tw-ring-color: var(--brand-blue) !important;
+}
+
+.text-cyan-500 {
+    color: var(--brand-blue) !important;
+}
+
+.bg-cyan-950\/60 {
+    background-color: rgb(18 63 109 / 0.6) !important;
+}
+
+.journal-cell {
+    @apply h-14 min-w-20 border border-zinc-200 text-center align-middle transition hover:bg-cyan-50 dark:border-zinc-800 dark:hover:bg-cyan-950/60;
+}
+
+.form-field {
+    @apply w-full rounded-md border-zinc-300 bg-white text-zinc-950 shadow-sm focus:border-cyan-500 focus:ring-cyan-500 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100;
+}
